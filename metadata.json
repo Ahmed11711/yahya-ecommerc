@@ -1,0 +1,5 @@
+{
+  "name": "OmniMarket Multi-Vendor Marketplace",
+  "description": "A comprehensive multi-vendor e-commerce platform featuring distinct dashboards for Admins, Vendors, and Customers, supporting centralized checkout with automated order splitting.",
+  "requestFramePermissions": []
+}
